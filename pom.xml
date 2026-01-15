@@ -12,7 +12,7 @@
         <maven.compiler.source>1.8</maven.compiler.source>
         <maven.compiler.target>1.8</maven.compiler.target>
         <version.slf4j>1.7.28</version.slf4j>
-        <version.vertx>3.9.2</version.vertx>
+        <version.vertx>4.5.24</version.vertx>
         <version.junit>5.4.2</version.junit>
     </properties>
 
